@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMBAK!</title>
+    <link rel="stylesheet" href="game.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Tembak Lovenya!</h1>
+
+        <p class="subtitle">
+            Tekan tombol di bawah untuk mengirim hati.
+        </p>
+
+        <div class="arena">
+
+            <!-- Orang A -->
+            <div class="player">
+
+                <img src="putra.jpeg" alt="Player A">
+
+                <h2>Putra</h2>
+
+            </div>
+
+            <!-- Tempat hati nanti -->
+            <div class="love-area">
+
+            </div>
+
+            <!-- Orang B -->
+            <div class="player target">
+
+                <img src="caca.jpeg" alt="Player B">
+
+                <h2>Caca</h2>
+
+            </div>
+
+        </div>
+
+        <div class="counter">
+
+            ❤️ <span id="score">0</span> / 10
+
+        </div>
+
+        <button id="shootBtn">
+
+            Kirim ❤️
+
+        </button>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
