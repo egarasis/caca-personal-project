@@ -167,7 +167,7 @@ function shootLove() {
         },
       );
 
-      if (score >= maxScore) {
+      if (score == maxScore) {
         shootBtn.style.display = "none";
 
         const nextBtn = document.createElement("a");
