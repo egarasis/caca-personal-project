@@ -12,6 +12,15 @@ function typeGreeting() {
   }
 }
 
+document.body.addEventListener(
+  "click",
+  () => {
+    const music = document.getElementById("player");
+    music.play();
+  },
+  { once: true },
+);
+
 // Create floating elements
 const floatingElements = ["💙", "🩵", "🐈", "🐱", "🐾"];
 function createFloating() {
